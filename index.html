@@ -386,40 +386,51 @@
       <div class="creds-timeline reveal">
         <div class="creds-timeline-label">Academic &amp; Practice Timeline</div>
         <div class="creds-timeline-track">
+          <!-- Education milestones: use --edu modifier -->
           <div class="creds-timeline-item">
             <div class="creds-tl-year">2012</div>
-            <div class="creds-tl-dot"></div>
+            <div class="creds-tl-dot creds-tl-dot--edu"></div>
             <div class="creds-tl-milestone">Enrolled — BDS</div>
             <div class="creds-tl-detail">Govt. Dental College &amp; Hospital, Ahmedabad</div>
           </div>
           <div class="creds-timeline-connector"></div>
           <div class="creds-timeline-item">
             <div class="creds-tl-year">2016</div>
-            <div class="creds-tl-dot"></div>
+            <div class="creds-tl-dot creds-tl-dot--edu"></div>
             <div class="creds-tl-milestone">BDS Completed</div>
             <div class="creds-tl-detail">Gujarat's premier government dental institution</div>
           </div>
           <div class="creds-timeline-connector"></div>
           <div class="creds-timeline-item">
             <div class="creds-tl-year">2020</div>
-            <div class="creds-tl-dot"></div>
+            <div class="creds-tl-dot creds-tl-dot--edu"></div>
             <div class="creds-tl-milestone">MDS Completed</div>
             <div class="creds-tl-detail">Periodontology &amp; Implantology — AMC Dental College</div>
           </div>
           <div class="creds-timeline-connector"></div>
+          <!-- Practice milestones: use --practice modifier -->
           <div class="creds-timeline-item">
             <div class="creds-tl-year">2021</div>
-            <div class="creds-tl-dot creds-tl-dot--active"></div>
+            <div class="creds-tl-dot creds-tl-dot--practice"></div>
             <div class="creds-tl-milestone">Maa Dental Clinic Founded</div>
             <div class="creds-tl-detail">ONGC Road, Ankleshwar — serving 6000+ patients</div>
           </div>
           <div class="creds-timeline-connector"></div>
           <div class="creds-timeline-item">
             <div class="creds-tl-year">2022</div>
-            <div class="creds-tl-dot"></div>
+            <div class="creds-tl-dot creds-tl-dot--practice"></div>
             <div class="creds-tl-milestone">MDS Degree Conferred</div>
             <div class="creds-tl-detail">Gujarat University — Reg. No. A-13435, GSDC</div>
           </div>
+        </div>
+        <!-- Legend explaining the two node types -->
+        <div class="creds-timeline-legend">
+          <span class="creds-legend-item">
+            <span class="creds-legend-dot creds-legend-dot--edu"></span> Education
+          </span>
+          <span class="creds-legend-item">
+            <span class="creds-legend-dot creds-legend-dot--practice"></span> Practice
+          </span>
         </div>
       </div>
 
@@ -456,9 +467,14 @@
         <div class="service-card service-highlight reveal">
           <span class="service-badge">Speciality</span>
           <div class="service-icon teal">
+            <!-- Implant: screw/post entering jaw -->
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="28" height="28">
-              <path
-                d="M12 2C10 2 8.5 3.5 8.5 5.5C8.5 7 9 8 9.5 9L10.5 15C10.5 15 10.8 17 11 19C11.2 21 12 22 12 22C12 22 12.8 21 13 19C13.2 17 13.5 15 13.5 15L14.5 9C15 8 15.5 7 15.5 5.5C15.5 3.5 14 2 12 2Z" />
+              <path d="M12 2v10" />
+              <path d="M9 5h6" />
+              <path d="M9 8h6" />
+              <path d="M10 12h4l1 4H9l1-4z" />
+              <path d="M11 16v6" />
+              <path d="M9 22h6" />
             </svg>
           </div>
           <h3>Dental Implants</h3>
@@ -469,10 +485,10 @@
         <!-- Service 2: Periodontal Treatment -->
         <div class="service-card reveal">
           <div class="service-icon teal">
+            <!-- Gum/shield: protective gum line -->
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="28" height="28">
-              <path d="M4.5 12.5C4.5 12.5 8 6 12 6C16 6 19.5 12.5 19.5 12.5" />
-              <path d="M7 15C7 15 9 11 12 11C15 11 17 15 17 15" />
-              <circle cx="12" cy="17" r="2" />
+              <path d="M12 3L4 7v5c0 4.97 3.46 9.28 8 10 4.54-.72 8-5.03 8-10V7l-8-4z" />
+              <path d="M9 12l2 2 4-4" />
             </svg>
           </div>
           <h3>Periodontal (Gum) Treatment</h3>
@@ -483,10 +499,10 @@
         <!-- Service 3: Root Canal -->
         <div class="service-card reveal">
           <div class="service-icon blue">
+            <!-- Root/drill: rotary file entering canal -->
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="28" height="28">
-              <path
-                d="M12 3C10 3 8 5 8 8C8 11 9 14 10 17C10.5 18.5 11 20 12 21C13 20 13.5 18.5 14 17C15 14 16 11 16 8C16 5 14 3 12 3Z" />
-              <line x1="12" y1="8" x2="12" y2="16" />
+              <path d="M12 2C9.5 2 8 4 8 6.5c0 1.5.5 3 1 4.5l1.5 8c.2 1 .8 3 1.5 3s1.3-2 1.5-3L15 11c.5-1.5 1-3 1-4.5C16 4 14.5 2 12 2z" />
+              <line x1="12" y1="6" x2="12" y2="15" stroke-dasharray="2 2" />
             </svg>
           </div>
           <h3>Root Canal Treatment</h3>
@@ -497,8 +513,17 @@
         <!-- Service 4: Teeth Whitening -->
         <div class="service-card reveal">
           <div class="service-icon mint">
+            <!-- Sparkle/sun rays: brightness/whitening -->
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="28" height="28">
-              <path d="M12 2L14 8L20 8L15 12L17 18L12 14L7 18L9 12L4 8L10 8L12 2Z" />
+              <circle cx="12" cy="12" r="4" />
+              <line x1="12" y1="2" x2="12" y2="5" />
+              <line x1="12" y1="19" x2="12" y2="22" />
+              <line x1="4.22" y1="4.22" x2="6.34" y2="6.34" />
+              <line x1="17.66" y1="17.66" x2="19.78" y2="19.78" />
+              <line x1="2" y1="12" x2="5" y2="12" />
+              <line x1="19" y1="12" x2="22" y2="12" />
+              <line x1="4.22" y1="19.78" x2="6.34" y2="17.66" />
+              <line x1="17.66" y1="6.34" x2="19.78" y2="4.22" />
             </svg>
           </div>
           <h3>Teeth Whitening</h3>
@@ -509,11 +534,12 @@
         <!-- Service 5: Braces / Orthodontics -->
         <div class="service-card reveal">
           <div class="service-icon blue">
+            <!-- Arch wire + brackets -->
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="28" height="28">
-              <rect x="4" y="9" width="16" height="6" rx="3" />
-              <line x1="8" y1="9" x2="8" y2="15" />
-              <line x1="12" y1="9" x2="12" y2="15" />
-              <line x1="16" y1="9" x2="16" y2="15" />
+              <path d="M4 12 Q12 6 20 12" />
+              <rect x="6" y="10" width="4" height="4" rx="1" />
+              <rect x="14" y="10" width="4" height="4" rx="1" />
+              <line x1="10" y1="12" x2="14" y2="12" />
             </svg>
           </div>
           <h3>Braces &amp; Orthodontics</h3>
@@ -524,13 +550,14 @@
         <!-- Service 6: Cosmetic Dentistry -->
         <div class="service-card reveal">
           <div class="service-icon teal">
+            <!-- Smile face with sparkle -->
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="28" height="28">
-              <path d="M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12" />
-              <path d="M15 9C15 9 14 11 12 11C10 11 9 9 9 9" />
-              <circle cx="9" cy="7" r="1" />
-              <circle cx="15" cy="7" r="1" />
-              <path d="M16 3L22 3L22 9" />
-              <line x1="22" y1="3" x2="17" y2="8" />
+              <circle cx="12" cy="12" r="9" />
+              <path d="M8 14s1.5 2 4 2 4-2 4-2" />
+              <line x1="9" y1="10" x2="9" y2="10" stroke-linecap="round" stroke-width="2" />
+              <line x1="15" y1="10" x2="15" y2="10" stroke-linecap="round" stroke-width="2" />
+              <line x1="19" y1="4" x2="20" y2="3" />
+              <line x1="20" y1="4" x2="19" y2="3" />
             </svg>
           </div>
           <h3>Cosmetic Dentistry</h3>
@@ -539,11 +566,13 @@
         </div>
 
         <!-- Service 7: General Dentistry -->
-        <div class="service-card reveal">
+        <div class="service-card reveal service-card--centered">
           <div class="service-icon mint">
+            <!-- Cross / medical kit: general health -->
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="28" height="28">
-              <path
-                d="M12 2L14.5 5.5C14.5 5.5 18 6 18 9.5C18 13 15 15 14 18C13.5 19.5 13 22 12 22C11 22 10.5 19.5 10 18C9 15 6 13 6 9.5C6 6 9.5 5.5 9.5 5.5L12 2Z" />
+              <rect x="3" y="3" width="18" height="18" rx="4" />
+              <line x1="12" y1="8" x2="12" y2="16" />
+              <line x1="8" y1="12" x2="16" y2="12" />
             </svg>
           </div>
           <h3>General Dentistry</h3>
@@ -567,49 +596,103 @@
 
       <div class="why-us-grid">
         <div class="why-us-card reveal">
-          <div class="why-us-icon">💉</div>
+          <div class="why-us-icon">
+            <!-- Syringe: painless injections -->
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="28" height="28">
+              <path d="M18 2l4 4-4 4" />
+              <path d="M14 6l8-4" />
+              <path d="M2 22l7-7" />
+              <path d="M8 15l-2 2" />
+              <path d="M7 8l9 9" />
+              <path d="M10 5l9 9" />
+              <path d="M6 17l1-1" />
+            </svg>
+          </div>
           <h3>Painless Injections &amp; Treatment</h3>
           <p>We use the latest anaesthetic techniques to ensure completely painless injections and procedures — so you
             can relax from start to finish.</p>
         </div>
 
         <div class="why-us-card reveal">
-          <div class="why-us-icon">💰</div>
+          <div class="why-us-icon">
+            <!-- Banknote/tag: value for money -->
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="28" height="28">
+              <rect x="2" y="6" width="20" height="12" rx="2" />
+              <circle cx="12" cy="12" r="3" />
+              <path d="M6 12h.01M18 12h.01" />
+            </svg>
+          </div>
           <h3>Value for Your Money</h3>
           <p>High-quality dental care at fair and transparent prices. No hidden charges, no unnecessary procedures —
             just honest dentistry that respects your budget.</p>
         </div>
 
         <div class="why-us-card reveal">
-          <div class="why-us-icon">🏆</div>
+          <div class="why-us-icon">
+            <!-- Award/badge: long-term solutions -->
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="28" height="28">
+              <circle cx="12" cy="9" r="7" />
+              <path d="M8.21 13.89L7 23l5-3 5 3-1.21-9.12" />
+            </svg>
+          </div>
           <h3>Permanent &amp; Long-Term Solutions</h3>
           <p>Every treatment is done with well-finished, durable results in mind. We focus on solutions that last — not
             quick fixes.</p>
         </div>
 
         <div class="why-us-card reveal">
-          <div class="why-us-icon">📋</div>
+          <div class="why-us-icon">
+            <!-- Clipboard/checklist: standard protocol -->
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="28" height="28">
+              <path d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2" />
+              <rect x="9" y="3" width="6" height="4" rx="1" />
+              <line x1="9" y1="12" x2="15" y2="12" />
+              <line x1="9" y1="16" x2="13" y2="16" />
+            </svg>
+          </div>
           <h3>Standard Protocol &amp; Materials</h3>
           <p>We strictly follow standard treatment protocols and use only certified, high-grade dental materials for
             every procedure.</p>
         </div>
 
         <div class="why-us-card reveal">
-          <div class="why-us-icon">✨</div>
+          <div class="why-us-icon">
+            <!-- Sparkles: cleanliness/sterile -->
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="28" height="28">
+              <path d="M12 3v3M12 18v3M3 12h3M18 12h3" />
+              <path d="M5.64 5.64l2.12 2.12M16.24 16.24l2.12 2.12M5.64 18.36l2.12-2.12M16.24 7.76l2.12-2.12" />
+              <circle cx="12" cy="12" r="3" />
+            </svg>
+          </div>
           <h3>Cleanliness at Its Best</h3>
           <p>Our clinic maintains the highest standards of sterilisation and hygiene. Every instrument, surface, and
             unit is sanitised before your visit.</p>
         </div>
 
         <div class="why-us-card reveal">
-          <div class="why-us-icon">🛋️</div>
+          <div class="why-us-icon">
+            <!-- Home/house: home-like ambience -->
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="28" height="28">
+              <path d="M3 12L12 3l9 9" />
+              <path d="M9 21V12h6v9" />
+              <path d="M3 12v9h18v-9" />
+            </svg>
+          </div>
           <h3>Good Ambience &amp; Home-Like Feel</h3>
           <p>Step into a calm, welcoming environment that feels more like home than a clinic. Designed to ease dental
             anxiety and make every visit pleasant.</p>
         </div>
 
         <div class="why-us-card reveal">
-          <div class="why-us-icon">🤝</div>
+          <div class="why-us-icon">
+            <!-- Users/team: well-mannered staff -->
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="28" height="28">
+              <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2" />
+              <circle cx="9" cy="7" r="4" />
+              <path d="M23 21v-2a4 4 0 00-3-3.87" />
+              <path d="M16 3.13a4 4 0 010 7.75" />
+            </svg>
+          </div>
           <h3>Well-Mannered Assistant Staff</h3>
           <p>Our dental assistants are trained, courteous, and always ready to assist — ensuring you feel cared for at
             every step of your treatment.</p>
@@ -964,8 +1047,31 @@
               <h4>Clinic Timings</h4>
               <p>
                 <strong>Monday to Saturday</strong><br>
-                🌅 Morning: 10:30 AM – 1:30 PM<br>
-                🌆 Evening: 5:30 PM – 7:30 PM
+                <span class="timing-row">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="14" height="14" style="display:inline-block;vertical-align:middle;margin-right:4px;color:var(--teal-600)">
+                    <circle cx="12" cy="12" r="4"/>
+                    <line x1="12" y1="2" x2="12" y2="5"/>
+                    <line x1="12" y1="19" x2="12" y2="22"/>
+                    <line x1="2" y1="12" x2="5" y2="12"/>
+                    <line x1="19" y1="12" x2="22" y2="12"/>
+                    <line x1="4.22" y1="4.22" x2="6.34" y2="6.34"/>
+                    <line x1="17.66" y1="17.66" x2="19.78" y2="19.78"/>
+                    <line x1="4.22" y1="19.78" x2="6.34" y2="17.66"/>
+                    <line x1="17.66" y1="6.34" x2="19.78" y2="4.22"/>
+                  </svg>
+                  Morning: 10:30 AM – 1:30 PM
+                </span><br>
+                <span class="timing-row">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="14" height="14" style="display:inline-block;vertical-align:middle;margin-right:4px;color:var(--teal-600)">
+                    <path d="M17 18a5 5 0 00-10 0"/>
+                    <line x1="12" y1="2" x2="12" y2="9"/>
+                    <line x1="4.22" y1="10.22" x2="5.64" y2="11.64"/>
+                    <line x1="1" y1="18" x2="3" y2="18"/>
+                    <line x1="21" y1="18" x2="23" y2="18"/>
+                    <line x1="18.36" y1="11.64" x2="19.78" y2="10.22"/>
+                  </svg>
+                  Evening: 5:30 PM – 7:30 PM
+                </span>
               </p>
             </div>
           </div>
