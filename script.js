@@ -238,3 +238,132 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
 });
+
+
+// ==========================================
+// 6. CERTIFICATE LIGHTBOX
+// ==========================================
+const certData = {
+  'cert-registration': {
+    src: 'images/cert-registration.png',
+    caption: 'Gujarat State Dental Council — Certificate of Registration · Reg. No. A-13435 · Dr. Mihir R. Patel'
+  },
+  'cert-mds': {
+    src: 'images/cert-mds.png',
+    caption: 'Gujarat University — Master of Dental Surgery (Periodontology) · AMC Dental College · Conferred January 2022'
+  }
+};
+
+function openLightbox(certKey) {
+  const lb = document.getElementById('cert-lightbox');
+  const img = document.getElementById('cert-lightbox-img');
+  const caption = document.getElementById('cert-lightbox-caption');
+  const data = certData[certKey];
+  if (!data || !lb) return;
+
+  img.src = data.src;
+  img.alt = data.caption;
+  caption.textContent = data.caption;
+  lb.classList.add('active');
+  document.body.style.overflow = 'hidden';
+}
+
+function closeLightbox(e) {
+  // Close on backdrop click or explicit call (no event)
+  if (e && e.target !== document.getElementById('cert-lightbox')) return;
+  const lb = document.getElementById('cert-lightbox');
+  if (!lb) return;
+  lb.classList.remove('active');
+  document.body.style.overflow = '';
+}
+
+// Close on Escape key
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape') closeLightbox();
+});
+
+
+// ==========================================
+// 7. CLINIC GALLERY LIGHTBOX & SLIDESHOW
+// ==========================================
+const galleryImages = [
+  {
+    src: 'images/clinic-chair-1.jpg',
+    caption: 'Consultation Room — Advanced dental chair unit equipped with interactive digital X-ray display.'
+  },
+  {
+    src: 'images/clinic-chair-2.jpg',
+    caption: 'Treatment Room — Secondary advanced chair unit (Everest) optimizing treatment efficiency.'
+  },
+  {
+    src: 'images/implant-equipment.jpg',
+    caption: 'Advanced Implantology Equipment — COXO surgical motor unit and premium Osstem TS SA implant kits.'
+  },
+  {
+    src: 'images/surgical-instruments.jpg',
+    caption: '100% Sterile Instrumentation — Class-leading surgical cassette setups, bone grafts (Healiguide & Novabone).'
+  },
+  {
+    src: 'images/endodontic-materials.jpg',
+    caption: 'Rotary Endodontics & Apex Locator — Advanced Neoendo file systems and rotary motor for precise root canals.'
+  }
+];
+
+let currentGalleryIndex = 0;
+
+function openGalleryLightbox(index) {
+  const lb = document.getElementById('gallery-lightbox');
+  const img = document.getElementById('gallery-lightbox-img');
+  const caption = document.getElementById('gallery-lightbox-caption');
+  if (!lb || !img || !caption) return;
+
+  currentGalleryIndex = index;
+  img.src = galleryImages[index].src;
+  img.alt = galleryImages[index].caption;
+  caption.textContent = galleryImages[index].caption;
+  
+  lb.classList.add('active');
+  document.body.style.overflow = 'hidden';
+}
+
+function closeGalleryLightbox(e) {
+  // Close on backdrop click or explicit close button
+  if (e && e.target !== document.getElementById('gallery-lightbox') && e.target !== document.getElementById('gallery-lightbox-inner')) return;
+  const lb = document.getElementById('gallery-lightbox');
+  if (!lb) return;
+  lb.classList.remove('active');
+  document.body.style.overflow = '';
+}
+
+function navigateGallery(direction) {
+  currentGalleryIndex = (currentGalleryIndex + direction + galleryImages.length) % galleryImages.length;
+  const img = document.getElementById('gallery-lightbox-img');
+  const caption = document.getElementById('gallery-lightbox-caption');
+  if (img && caption) {
+    img.style.opacity = '0';
+    setTimeout(() => {
+      img.src = galleryImages[currentGalleryIndex].src;
+      img.alt = galleryImages[currentGalleryIndex].caption;
+      caption.textContent = galleryImages[currentGalleryIndex].caption;
+      img.style.opacity = '1';
+    }, 150);
+  }
+}
+
+// Keyboard navigation for both lightboxes
+document.addEventListener('keydown', (e) => {
+  const certLb = document.getElementById('cert-lightbox');
+  const galleryLb = document.getElementById('gallery-lightbox');
+
+  if (certLb && certLb.classList.contains('active')) {
+    if (e.key === 'Escape') closeLightbox();
+  }
+
+  if (galleryLb && galleryLb.classList.contains('active')) {
+    if (e.key === 'ArrowRight') navigateGallery(1);
+    if (e.key === 'ArrowLeft') navigateGallery(-1);
+    if (e.key === 'Escape') closeGalleryLightbox();
+  }
+});
+
+
